@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# design-skill working files (screenshots, direction sheet)
+/.taste-skill
+
+# full-size original images (web copies are in assets/images, built by scripts/optimize-images.mjs)
+/_source-images
+
+# UI/UX audit report and screenshots
+/audit

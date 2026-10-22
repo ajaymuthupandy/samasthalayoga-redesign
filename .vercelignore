@@ -1,0 +1,7 @@
+# Keep the deployment upload small: only what the build needs.
+_source-images
+audit
+scripts
+.taste-skill
+README.md
+AGENTS.md
